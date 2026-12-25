@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-12-26 01:50:36",
+    "preview": "URGENT: Your bank account will be blocked within 24 hours. Share your OTP and verification...",
+    "score": 80,
+    "risk_level": "VERY HIGH RISK",
+    "indicators": [
+      "Requests an OTP or sensitive code",
+      "Urgent account or service threat",
+      "Suspicious link or shortened URL"
+    ]
+  }
+]
